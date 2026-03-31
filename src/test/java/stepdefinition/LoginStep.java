@@ -19,7 +19,7 @@ public class LoginStep {
 	    driver.get("https://www.saucedemo.com/");
 	    driver.manage().window().maximize();
 	}
-
+//comments
 	@When("User Login with valid credentials")
 	public void user_login_with_valid_credentials() {
 		driver.findElement(By.id("user-name")).sendKeys("standard_user");
